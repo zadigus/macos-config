@@ -543,3 +543,6 @@ export AWS_PROFILE=${aws_profile}
 EOF
 
 aws sso login
+
+# auth0
+brew install auth0
